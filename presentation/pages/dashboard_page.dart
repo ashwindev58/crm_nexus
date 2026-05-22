@@ -1,10 +1,13 @@
 import 'package:flutter/material.dart';
 import 'package:flutter_bloc/flutter_bloc.dart';
 
+import '../../../../core/widgets/tittle_widget.dart';
 import '../bloc/dashboard_bloc.dart';
 import '../widgets/dashboard_loading.dart';
 import '../widgets/performance_overview.dart';
+import '../widgets/quick_actions.dart';
 import '../widgets/recent_activity_stream.dart';
+import '../widgets/upcoming_meetings.dart';
 
 class DashboardPage extends StatelessWidget {
   const DashboardPage({super.key});
@@ -16,14 +19,7 @@ class DashboardPage extends StatelessWidget {
       appBar: AppBar(
         backgroundColor: Colors.white,
         elevation: 0,
-        title: const Text(
-          'CRM Dashboard',
-          style: TextStyle(
-            color: Colors.black87,
-            fontWeight: FontWeight.bold,
-            fontSize: 20,
-          ),
-        ),
+        title: tittileWidget(text: 'CRM Dashboard'),
         actions: [
           IconButton(
             icon: const Icon(Icons.refresh, color: Color(0xFF4F46E5)),
@@ -54,7 +50,11 @@ class DashboardPage extends StatelessWidget {
                 crossAxisAlignment: CrossAxisAlignment.start,
                 children: [
                   PerformanceOverview(state: state),
-                  const SizedBox(height: 32),
+                  const SizedBox(height: 28),
+                  const QuickActions(),
+                  const SizedBox(height: 28),
+                  const UpcomingMeetings(),
+                  const SizedBox(height: 28),
                   const RecentActivityStream(),
                 ],
               ),

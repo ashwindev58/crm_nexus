@@ -12,7 +12,7 @@ class DashboardLoading extends StatelessWidget {
         child: Column(
           mainAxisAlignment: MainAxisAlignment.center,
           children: [
-            loaderWidget(),
+            loaderWidget(msgLoading: 'Loading dashboard...'),
           ],
         ),
       ),

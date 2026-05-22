@@ -40,8 +40,10 @@ class RecentActivityStream extends StatelessWidget {
           'Recent Activity Stream',
           style: TextStyle(
             fontSize: 18,
-            fontWeight: FontWeight.bold,
-            color: Colors.black87,
+            fontWeight: FontWeight.w700,
+            color: Color(0xFF1B1B1B),
+            letterSpacing: 0.3,
+            height: 1.4,
           ),
         ),
         const SizedBox(height: 16),
